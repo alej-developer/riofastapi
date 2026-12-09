@@ -1,6 +1,8 @@
 # Rio API
 
-API REST construida con Python y FastAPI. Incluye un CRUD completo de tareas, ciberseguridad por capas (CORS restrictivo, rate limiting, cabeceras HTTP de seguridad), validación estricta de datos con Pydantic, suite de tests automatizados y un frontend minimalista servido desde el mismo servidor.
+Rio API is a task CRUD API built with FastAPI, with layered security (restrictive CORS, rate limiting, security headers) and Pydantic validation.
+It includes automated tests and a minimal frontend served by the same server.
+Run it with Docker or deploy it to Google Cloud Run — see the README sections below.
 
 ---
 
